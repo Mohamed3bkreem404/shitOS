@@ -99,7 +99,7 @@
 |---|---|---|
 | `;` | Run commands sequentially, regardless of success | `pwd; ls` |
 | `&&` | Run next command only if previous command succeeds | `mkdir test && cd test` |
-| `||` | Run next command only if previous command fails | `cd missing || echo "Failed"` |
+| `\|\|` | Run next command only if previous command fails | `cd missing \|\| echo "Failed"` |
 
 **Globbing (filename patterns)**
 
@@ -138,7 +138,7 @@
 | `info command` | Open GNU Info documentation |
 | `pinfo command` | Alternative interactive Info viewer; may need installation |
 | `ls /usr/share/doc` | List locally installed package documentation |
-| `date -s "..." ` | Set system date/time; requires privileges and changes system time |
+| `date -s "..."` | Set system date/time; requires privileges and changes system time |
 
 **Manual page sections to remember**
 
@@ -157,9 +157,9 @@
 | `2>/dev/null` | Discard stderr | `command 2>/dev/null` |
 | `&>` | Redirect stdout and stderr to one file (Bash) | `command &> output.txt` |
 | `> file 2>&1` | Redirect stdout, then send stderr to the same destination | `command > output.txt 2>&1` |
-| `|` | Send stdout of one command to another command's stdin | `ps aux | less` |
+| `\|` | Send stdout of one command to another command's stdin | `ps aux \| less` |
 | `less` | Display long output page by page | `less /etc/passwd` |
-| `tee` | Write stdin to both terminal and file | `ls | tee files.txt` |
+| `tee` | Write stdin to both terminal and file | `ls \| tee files.txt` |
 
 **Important:** `>` overwrites a file. Use `>>` when you want to append instead.
 
